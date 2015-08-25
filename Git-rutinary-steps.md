@@ -1,4 +1,4 @@
-Call git commands from system prompt $ in the dev directory, e.g. ~/TradingLab/<Project name>
+Call git commands from system prompt $ in the dev directory, e.g. ~/TradingLab/MyProject
 
 $ git -h
 
@@ -8,7 +8,7 @@ $ git init
 
 When creating a clone from an external repository:
 
-$ git clone https://github.com/TradingStrategyLab/<project name>.git
+$ git clone https://github.com/TradingLab/AProject.git
 
 It is recommended the use of ssh, for this, we generate a public key in our system:
 
@@ -24,7 +24,7 @@ $ cat ~/.ssh/id_rsa.pub
 
 Copy the public key and create a SSH conection in Github, paste the public key.
 
-$ cd ~/TradingLab/<project name>
+$ cd ~/TradingLab/MyProject
 
 Test the connection, try to SSH into GitHub.
 
@@ -52,13 +52,13 @@ $ git commit -m "Commit test"
 
 Now upload the first version to GitHub repository:
 
-$ git push <project name> master
+$ git push MyProject master
 
 Enter the corresponding password submitted previously the GitHub with the public ssh key_
 
 The very fist time it is required previous push operation this:
 
-$ git pull <project name> master
+$ git pull MyProject master
 
 
 
