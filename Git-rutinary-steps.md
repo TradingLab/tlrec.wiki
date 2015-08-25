@@ -54,9 +54,9 @@ Now upload the first version to GitHub repository:
 
 $ git push MyProject master
 
-Enter the corresponding password submitted previously the GitHub with the public ssh key_
+Enter the corresponding password submitted previously the GitHub with the public ssh key.
 
-The very fist time it is required previous push operation this:
+The very fist time it is required previously to any push operation this:
 
 $ git pull MyProject master
 
