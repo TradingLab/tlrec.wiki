@@ -2,7 +2,7 @@ Call git commands from system prompt $ in the dev directory, e.g. ~/TradingLab/M
 
 $ git -h
 
-# Set up git environment
+## Set up git environment
 Go to the development directory to start git operation and press:
 $ git init
 
