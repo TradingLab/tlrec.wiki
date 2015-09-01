@@ -57,7 +57,7 @@ $ git push MyProject master
 
 Enter the corresponding password submitted previously the GitHub with the public ssh key.
 
-The very fist time it is required previously to any push operation this:
+Before any push operation it is required previously this command:
 
 $ git pull MyProject master
 
