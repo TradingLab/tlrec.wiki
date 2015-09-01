@@ -30,10 +30,11 @@ Test the connection, try to SSH into GitHub.
 
 $ ssh -T git@github.com
 
-Generate in local server the recomended readme file:
+Generate in local server the recommended readme file:
 
 $ touch README.md
 
+## Development steps
 Here we have a void file, check version status:
 
 $ git status
