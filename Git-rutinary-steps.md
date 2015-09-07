@@ -19,13 +19,13 @@ First set up the email and user name:
 
 $ git config --global user.email "mail@domain.com"
 
-$ git config --global user.name "name"
+$ git config --global user.name "myname"
 
 $ ssh-keygen
 
 $ cat ~/.ssh/id_rsa.pub
 
-Copy the public key and create a SSH conection in Github, paste the public key.
+Open the file and copy the public key and create a SSH conection in Github, paste the public key.
 
 $ cd ~/TradingLab/MyProject
 
@@ -36,6 +36,10 @@ $ ssh -T git@github.com
 Generate in local server the recommended readme file:
 
 $ touch README.md
+
+Before any push operation it is required this command to refresh from repository:
+
+$ git pull MyProject master
 
 ## Development steps
 Here we have a void file, check version status:
@@ -59,10 +63,5 @@ Now upload the first version to GitHub repository:
 $ git push MyProject master
 
 Enter the corresponding password submitted previously the GitHub with the public ssh key.
-
-Before any push operation it is required this command to refresh from repository:
-
-$ git pull MyProject master
-
 
 
