@@ -15,7 +15,7 @@ $ git clone https://github.com/TradingLab/AProject.git
 
 It is recommended the use of ssh, for this, we generate a public key in your local system:
 
-First set the email and user name:
+First set up the email and user name:
 
 $ git config --global user.email "mail@domain.com"
 
