@@ -1,9 +1,12 @@
-Call git commands from system prompt $ in the dev directory, e.g. ~/TradingLab/MyProject
+Call git commands from system prompt $ in the dev directory, e.g.
+
+$ cd ~/TradingLab/MyProject
 
 $ git -h
 
 ## Set up git environment
 Go to the development directory to start git operation and press:
+
 $ git init
 
 When creating a clone from an external repository:
