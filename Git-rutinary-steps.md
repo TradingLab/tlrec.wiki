@@ -37,7 +37,7 @@ Generate in local server the recommended readme file:
 
 $ touch README.md
 
-Before any push operation it is required this command to refresh from repository:
+Before any push operation it is required this command to refresh from external repository:
 
 $ git pull MyProject master
 
