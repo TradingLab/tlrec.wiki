@@ -13,7 +13,7 @@ When creating a clone from an external repository, you have this command:
 
 $ git clone https://github.com/TradingLab/AProject.git
 
-It is recommended the use of ssh, for this, we generate a public key in our system:
+It is recommended the use of ssh, for this, we generate a public key in your local system:
 
 First set the email and user name:
 
