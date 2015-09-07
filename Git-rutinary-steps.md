@@ -42,7 +42,7 @@ Before any push operation it is required this command to refresh from external r
 $ git pull MyProject master
 
 ## Development steps
-Here we have a void file, check version status:
+Here we have a void file README.md, check version status:
 
 $ git status
 
@@ -62,6 +62,8 @@ Now upload the first version to GitHub repository:
 
 $ git push MyProject master
 
-Enter the corresponding password submitted previously the GitHub with the public ssh key.
+For that command, enter the corresponding password submitted previously to the GitHub with the public ssh key.
+
+The repository is now updated.
 
 
