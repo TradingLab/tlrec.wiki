@@ -9,7 +9,7 @@ Go to the development directory to start git operation and press:
 
 $ git init
 
-When creating a clone from an external repository, you have this command:
+For creating a clone from an external repository, you have this command:
 
 $ git clone https://github.com/TradingLab/AProject.git
 
